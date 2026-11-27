@@ -1,1 +1,2 @@
 alias hg="history | grep "
+alias zshconfig="vi ~/.zshrc"
