@@ -107,9 +107,12 @@ fi
 # Example aliases
 # alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
-source .alias
+source ~/.alias
 
 export PATH="$HOME/.local/bin:$PATH"
 
 eval "$(atuin init zsh)"
+eval "$(direnv hook zsh)"
 eval "$(zoxide init zsh)"
+export PATH="/opt/homebrew/opt/postgresql@17/bin:$PATH"
+eval "$(mise activate zsh)"
